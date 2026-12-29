@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #222;
+    color: #eee;
+}
+
+.navbar {
+    background-color: #151515;
+    padding: 18px 40px;
+    overflow: hidden;
+}
+
+.logo {
+    color: #ff6a00;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.links {
+    float: right;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.links a:hover {
+    color: #ff6a00;
+}
+
+h1, h2, h3 {
+    color: #ff8c1a;
+}
+
+.photo {
+    display: block;
+    width: 620px;
+    max-width: 100%;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+}
+
+.small {
+    width: 460px;
+}
+
+.section {
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    width: 260px;
+    margin: 10px;
+    padding-bottom: 10px;
+    background-color: #2d2d2d;
+    border: 1px solid #665533;
+    border-radius: 8px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px 8px 0 0;
+}
+
+.card p {
+    padding: 0 12px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #ff6a00;
+    color: white;
+    padding: 10px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    margin: 15px auto 0;
+    border-radius: 40px;
+    background-color: #1c1c1c;
+    color: #ff6a00;
+    font-size: 32px;
+}
+
+.facilities {
+    display: inline-block;
+    text-align: left;
+    line-height: 1.8;
+}
+
+.plan ul {
+    text-align: left;
+    line-height: 1.8;
+    min-height: 130px;
+}
+
+.popular {
+    border: 3px solid #ff6a00;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ff6a00;
+}
+
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #2d2d2d;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    text-align: left;
+}
+
+th {
+    background-color: #1c1c1c;
+    color: white;
+}
+
+.footer {
+    background-color: #1c1c1c;
+    color: #ccc;
+    text-align: center;
+    padding: 5px;
+}

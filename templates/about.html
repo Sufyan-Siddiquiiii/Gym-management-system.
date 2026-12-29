@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}About Us{% endblock %}
+
+{% block content %}
+<div class="section">
+    <h1>About Our Gym</h1>
+    <img class="photo small" src="{{ url_for('static', filename='images/about.jpg') }}" alt="Member training">
+    <h2>Our Mission</h2>
+    <p>Our mission is to provide an affordable, clean and friendly place
+       where everyone can improve their health and fitness.</p>
+</div>
+
+<div class="section">
+    <h2>Our Team</h2>
+    {% for member in team %}
+    <div class="card">
+        <div class="avatar">{{ member.name[0] }}</div>
+        <h3>{{ member.name }}</h3>
+        <p>{{ member.role }}</p>
+    </div>
+    {% endfor %}
+</div>
+
+<div class="section">
+    <h2>Our Facilities</h2>
+    <ul class="facilities">
+        {% for f in facilities %}
+        <li>{{ f }}</li>
+        {% endfor %}
+    </ul>
+</div>
+{% endblock %}

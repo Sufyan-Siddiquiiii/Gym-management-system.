@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Membership{% endblock %}
+
+{% block content %}
+<div class="section">
+    <h1>Membership Plans</h1>
+    <img class="photo small" src="{{ url_for('static', filename='images/membership.jpg') }}" alt="Gym machines">
+    {% for plan in plans %}
+    <div class="card plan {% if plan.name == 'Standard' %}popular{% endif %}">
+        <h3>{{ plan.name }}</h3>
+        <p class="price">Rs. {{ plan.price }} / month</p>
+        <ul>
+            {% for feature in plan.features %}
+            <li>{{ feature }}</li>
+            {% endfor %}
+        </ul>
+        <span class="button">Join Now</span>
+    </div>
+    {% endfor %}
+</div>
+
+<div class="section">
+    <h2>Our Services</h2>
+    <table>
+        <tr><th>Service</th><th>Description</th></tr>
+        {% for name, info in services %}
+        <tr><td>{{ name }}</td><td>{{ info }}</td></tr>
+        {% endfor %}
+    </table>
+</div>
+{% endblock %}
